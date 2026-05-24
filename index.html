@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+  <title>ECharts Test</title>
+
+  <style>
+    body {
+      margin: 0;
+      padding: 12px;
+      font-family: Arial, sans-serif;
+      background: #f5f7fa;
+      overflow-x: auto;
+    }
+
+  #chart {
+    width: 100%;
+    max-width: 1250px;
+    height: min(875px, calc(100vh - 24px));
+    min-height: 620px;
+    background: #ffffff;
+    border: 1px solid #d9e2e8;
+    box-sizing: border-box;
+  }
+    @media (max-width: 768px) {
+    #chart {
+      height: 520px;
+      min-height: auto;
+    }
+  }
+  </style>
+</head>
+<body>
+
+  <div id="chart"></div>
+
+  <!-- ECharts -->
+  <script src="https://cdn.jsdelivr.net/npm/echarts/dist/echarts.min.js"></script>
+
+  <!-- данные -->
+  <script src="./data.js"></script>
+
+  <!-- твой js -->
+  <script src="./main.js"></script>
+
+</body>
+</html>
